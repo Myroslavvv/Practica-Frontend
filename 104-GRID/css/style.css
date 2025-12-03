@@ -1,0 +1,89 @@
+.container {
+  /* grid-template-columns: 50px 50px 50px; */
+  /*всі 8 рядки розділить на 3 стовпчики вертик по 50px*/
+  /* grid-template-columns: 25% 50% 25%; */
+  /* grid-template-columns: 30% 70%; */
+  /*всі 8 рядки розділить на стовпчики у відношенні %*/
+  /* grid-template-columns: 1fr 2fr; */
+  /* grid-template-columns: 1fr 1fr; */
+  /* grid-template-columns: 150px 150px; */
+  /*всі 8 рядки розділить на 2 стовпчики у відношенні фракцій 1до2*/
+  /* grid-template-columns: repeat(10, 100px); */
+  /* grid-template-columns: repeat(10, 100px 150px 200px); */
+  /*тут 10-кільк.стовпч.,100px-ширина перш.стовп,150px-шир.другого*/
+  /* grid-template-rows: 100px 200px 300px 400px; */
+  /*100px-висота перш.рядка, 200px-висота другого.рядка*/
+  /* grid-column-gap: 10px; */
+  /* grid-row-gap: 10px; */
+  /* grid-gap: 20px; */
+  /*відстань між рядками і стовпчиками*/
+  /* grid-auto-rows: 100px; */
+  /*висота строки для якої не задана висота*/
+  /* grid-auto-rows: minmax(100px, 200px); */
+  /* grid-auto-rows: minmax(50px, auto); */
+  /*задає висоту і ширину рядка*/
+  display: grid;
+
+  /* justify-content: center; */
+  /*вирівнює по центру гориз стовпчики ширину(працює з головою віссюХ)*/
+  /* justify-content: flex-end; */
+  /*вирівнює праворуч гориз*/
+  /* justify-content: flex-start; */
+  /*вирівнює лівор гориз*/
+  /* justify-content: space-around; */
+  /* justify-content: space-between; */
+  /* justify-content: space-evenly; */
+  /*розсуває гориз*/
+  /* align-content: flex-end; */
+  /* align-items: center; */
+  /* align-items: flex-start; */
+  /* align-items: flex-end; */
+  /*звужує вирівнює вертикально(працює з другою віссюY)*/
+  /* justify-items: center; */
+  /*звужує вирівнює горизонтально стовпч*/
+
+  grid-template-areas:
+    "header header"
+    "sidebar content";
+  grid-gap: 10px;
+  grid-template-columns: 150px 1fr;
+  /*перш.стовпч sidebar ширина=150px*/
+  grid-template-rows: 50px 1fr;
+  /*перша строка header висота=50px*/
+}
+.item {
+  padding: 10px;
+  border: 1px solid black;
+  /* overflow: scroll; */
+  /*внутр верт.повзунок*/
+}
+.item-3 {
+  /* justify-self: end; */
+  /*звужує вирівнює гориз елемент*/
+  /* align-self: end; */
+  /*звужує вирівнює верт елемент*/
+  /* grid-column-start: 3; */
+  /* grid-column-end: 5; */
+  /* grid-row-start: 1; */
+  /* grid-row-end: 4; */
+  /*елемент починає 3 стовпч,закінч перед 5 стовпч,почин 1 рядка, закінч перед 4 рядком*/
+}
+.item-7 {
+  /* grid-row-start: 1; */
+  /* grid-column-end: 2; */
+  /*елемент починає 1 рядка, закінчує перед 2 стовпчиком*/
+  /* grid-column: 1/3; */
+  /*7 елемент почин 1 стовпч,закінчує перед 3 стовпч*/
+  /* grid-row: 2/5; */
+  /*7 елемент почин 2 ряд,закінчує перед 5 ряд*/
+}
+.header {
+  grid-area: header;
+}
+.sidebar {
+  grid-area: sidebar;
+  align-self: start;
+}
+.content {
+  grid-area: content;
+} /*за допомогою grid-template-areas ми задали скільки стовпч хто займає*/

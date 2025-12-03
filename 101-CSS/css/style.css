@@ -1,0 +1,241 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital@0;1&display=swap");
+
+/* * {
+  padding: 0;
+  margin: 0;
+} */
+
+body {
+  background-color: #f1f1f1; /*фон в body*/
+  color: #0f141e; /* весь текст в body*/
+
+  /* font-size: 16px;
+  font-weight: normal; 
+  font-family: "Roboto", sans-serif; */
+
+  font: normal 16px "Roboto", sans-serif;
+  /*одна строка заміняє три верхні*/
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+a:hover {
+  /* text-decoration: line-through; при наведенні перекреслює */
+  text-decoration: underline; /* при наведенні підкреслює*/
+}
+a:active {
+  color: blue; /* при нажатии виділяє синім */
+}
+a:visited {
+  color: orangered; /*оранжева по якій був перехід*/
+}
+
+h2 {
+  font-size: 30px;
+}
+
+.logo {
+  width: 200px;
+  border-radius: 50%;
+  box-shadow: 20px -6px 5px 7px rgba(0, 0, 0, 0.25);
+}
+.info {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 700px) {
+  .info {
+    text-align: center;
+    display: block;
+  }
+}
+
+.info-text {
+  margin-left: 40px;
+}
+.info-text h4 {
+  margin-bottom: 10px;
+}
+.info p {
+  /*тільки р*/
+  color: #86898f;
+  margin: 0; /*прибере відступи у р*/
+  font-style: italic;
+  font-weight: bold;
+  /* text-decoration: underline; */ /*підкреслення*/
+  /* text-decoration: line-through; */ /*перекреслення*/
+  text-decoration: none;
+  /* text-transform: lowercase; */ /*всі малими*/
+  /* text-transform: uppercase; */ /*всі великими*/
+  /* text-transform: capitalize; */ /*кожне слово з великої*/
+  /* letter-spacing: 15px; */ /* відст між буквами в словах */
+  /* word-spacing: 42px; */ /* відст між словами */
+}
+/* Box model */
+.container {
+  /* width: 100%; */
+  /* width: 75%; */
+  /* width: 300px; */
+  max-width: 750px; /* макс ширина */
+  margin: auto; /* автом.виставить відступи зовнішні(відцентрує)*/
+  padding-top: 30px;
+}
+
+.socials {
+  background-color: green;
+  padding: 15px 40px; /* внутр відступи */
+  /* padding-top: 15px; */
+  /* padding-right: 15px; */
+  /* padding-bottom: 15px; */
+  margin: 20px 15px; /* зовн відступ */
+  /* margin-top: 15px; */
+  /* margin-left: 15px; */
+  /* margin-bottom: 15px; */
+  border: 15px solid red; /* товщ рамки+колір*/
+  border-bottom-style: dotted; /*нижн рамка в крапк */
+  border-top-width: 5px; /* верх рамка товщ */
+  border-right-color: blue; /* прав рамка колір */
+}
+
+.box2 div {
+  color: blue; /* всі не прямі нащадки сині */
+}
+.box2 > div {
+  color: red; /* перші нащадки червоні */
+}
+
+.box-model > div {
+  float: left;
+  background: #0f141e;
+  height: 200px;
+  border: 4px solid red;
+  width: 25%;
+  box-sizing: border-box; /*розтягнув/зменшив все на всю ширину*/
+}
+
+.bg-yellow {
+  background: #fae78b;
+}
+.bg-green {
+  background: #7ef588;
+}
+.bg-red {
+  background: #fc9191;
+}
+.card {
+  padding: 15px 20px;
+  /* background: red; */
+  margin-bottom: 20px; /*відступи зовн*/
+  border-radius: 20px; /*округлює краї */
+}
+.card h2 {
+  margin-bottom: 10px;
+}
+.list {
+  padding: 0 20px;
+  /* list-style: none; */
+  /* list-style: circle; */
+}
+.list li {
+  color: gray;
+  margin-bottom: 10px;
+  border-bottom: 1px solid brown;
+}
+.table {
+  width: 100%;
+}
+.table td {
+  padding-bottom: 10px;
+}
+.table .temp td {
+  color: #e9da04; /*признач.для рядка*/
+}
+.table td:nth-child(3) {
+  color: rgb(49, 9, 224); /* призначення для конкретної 3-ї колонки*/
+}
+.table td:nth-child(1),
+.table td:nth-child(2) {
+  color: rgb(224, 9, 109); /* призначення для конкретнихї 1,2 колонки*/
+}
+.table td:nth-child(odd) {
+  color: rgb(49, 9, 224); /* призначення для непарної колонки*/
+}
+.link {
+  /* list-style: none; */
+  list-style: square;
+}
+.link li {
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ccc;
+}
+.contact h2 {
+  text-align: center;
+}
+.form-group label {
+  display: block; /* кожен label стає блоком в стовпчик*/
+  font-size: 14px;
+  color: #86898f;
+}
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: none;
+  background: transparent;
+  border-bottom: 1px solid #ccc;
+  color: black;
+  padding: 15px 0 10px;
+  outline: none;
+  font-family: inherit;
+}
+.row {
+  /* display: none; */
+  display: flex;
+  margin-bottom: 20px;
+}
+.row > .form-group {
+  width: 50%;
+  margin-right: 20px;
+}
+.row > .form-group:last-child {
+  margin-right: 0;
+}
+.btn {
+  background-color: #111;
+  padding: 20px 15px;
+  color: #fff;
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+.btn:hover {
+  opacity: 0.9;
+}
+
+/*position*/
+/* .position {
+  position: relative;
+  border: 1px solid black;
+  margin-top: 40px;
+  padding: 20px;
+  height: 300px;
+}
+.box {
+  position: static;
+  position: absolute;
+  position: fixed;
+  top: 100px;
+  left: 15px;
+  bottom: 0;
+  right: 15px;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: lightcoral;
+} */

@@ -1,0 +1,58 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+* {
+  box-sizing: border-box;
+}
+.header {
+  width: 100%;
+  height: 100px;
+  background: rgba(255, 160, 70, 0.8);
+  position: fixed;
+  /*фіксує елемент у вікні при прокрутці вниз*/
+  /* position: static; */
+  /*фіксує елемент у вікні за замовч*/
+  z-index: 2;
+}
+.box {
+  width: 200px;
+  height: 200px;
+  background: pink;
+  position: absolute;
+  /*Елемент зміщується відносно вікна*/
+
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  /*розміщує по центру елем*/
+}
+.circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: yellow;
+  position: absolute;
+  /*Елемент зміщується відносно предка(якщо там задано position: relative)*/
+
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  /*розміщує по центру елем*/
+  /* z-index: 1; */
+  /*задає слой*/
+}
+.circle-s {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: black;
+  position: absolute;
+  /*Елемент зміщується відносно предка(якщо там задано position: relative)*/
+
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  /*розміщує по центру елем*/
+}

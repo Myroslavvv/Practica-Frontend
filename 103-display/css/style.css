@@ -1,0 +1,125 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+* {
+  /* outline: 4px solid green !important; */
+  box-sizing: border-box;
+}
+.box {
+  width: 150px;
+  /* height: 150px; */
+  min-height: 150px;
+  /*min висота*/
+  background: blue;
+  color: yellowgreen;
+  /* margin-right: 50px; */
+  margin: 50px;
+  padding: 20px;
+  /* display: inline; */
+  /*тип відображення без впливу розмірів */
+  /* display: block; */
+  /*робить строку на всю ширину(div по замовчув)*/
+  display: inline-block;
+  /*блоки в лінію*/
+  /* display: none; */
+  /*прибере div блоки(тег)*/
+}
+.red {
+  color: rgb(255, 0, 0);
+  /* display: inline; */
+  /*тип відображення без впливу розмірів */
+  /* display: block; */
+  /*робить строку на всю ширину*/
+  /* display: none; */
+  /*прибере тег*/
+}
+/* .box-2 {
+  display: none;
+} */
+.parent {
+  display: flex;
+  /*всі блоки в ряд без переноса*/
+  /* flex-wrap: wrap; */
+  /*перенос строк display: flex*/
+  justify-content: center;
+  /*вирівнює блоки по ГОРИЗОНТАЛІ*/
+  align-items: center;
+  /*вирівнює блок по вертикалі центру по висоті внутрощів*/
+  /* align-items: inherit; */
+  /*вирівнює блок по батьк тегу*/
+  align-items: normal;
+}
+.left,
+.right {
+  width: 50%;
+  /*зробило пополам блоки*/
+  /* height: 300px; */
+  min-height: 300px;
+}
+.left {
+  background: green;
+}
+.right {
+  background: red;
+}
+
+.container {
+  display: flex;
+  height: 30vh;
+  /* тут головна вісь Х-горизонтально*/
+  /* flex-direction: row; */
+  /*за замовчуванням*/
+  /* flex-direction: row-reverse; */
+  /*обратно-справа на ліво*/
+  /* flex-direction: column; */
+  /*тепер головна вісь Y-напрям вертик*/
+  /* flex-direction: column-reverse; */
+  /*обратно знизу вверх*/
+  /* justify-content: center; */
+  /*вирівнює по центру гориз(працює з головою віссюХ)*/
+  /* justify-content: flex-end; */
+  /*вирівнює праворуч гориз*/
+  /* justify-content: flex-start; */
+  /*вирівнює лівор гориз*/
+  /* justify-content: space-around; */
+  /* justify-content: space-between; */
+  /* justify-content: space-evenly; */
+  /*розсуває гориз*/
+  /* align-items: center; */
+  /* align-items: flex-start; */
+  /* align-items: flex-end; */
+  /*вирівнює вертикально(працює з другою віссюY)*/
+}
+.item {
+  /* width: 30px; */
+  padding: 40px;
+  font-size: 25px;
+  border: 1px solid black;
+  height: fit-content;
+  width: fit-content;
+  /*висота і шир.по внутр.вмісту*/
+  /* flex-basis: 20%; */
+  /*розтягне кожен блок на заданий %*/
+  /* flex-basis: 900px; */
+  flex-grow: 1;
+  /*розтягнуло всі елем. по відношенню на вільне місце*/
+}
+.item-1 {
+  /* order: 3; */
+  /*зміна порядку даного елемента всеред контейнера*/
+  /* align-self: flex-end; */
+  /*вирівнює окремий елемент*/
+  /* flex-shrink: 4; */
+  /*елем.починає зжиматись в 4 рази скоріше*/
+}
+.item-2 {
+  flex-grow: 4;
+  /*розтягне елем.по відношенню 1:4*/
+}
+.item-3 {
+  /* order: 3; */
+  /* align-self: center; */
+  /*вирівнює окремий елемент*/
+}
